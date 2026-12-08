@@ -1,9 +1,9 @@
 cask "millcreator" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.2.7"
-  sha256 arm:   "4a20207cd919c70c5642338120b0403c9ce6e86fab3418ab126fa05764715109",
-         intel: "e4bdabdcf797aae8dcaf4fc8efef2df0aea0a45cbba8200edda0e4a13ff200ec"
+  version "1.2.8"
+  sha256 arm:   "048e114fa190a21eb84e8e04cc628b1ad525d6a8e5183ad79406bf19e27afa8b",
+         intel: "f4901664428df1d5c62898170661627f1abdd88cf629708058dfbaafede09b6e"
 
   url "https://github.com/michalsarna/MillCreator/releases/download/v#{version}/millcreator-v#{version}-macos-#{arch}.dmg"
   name "MillCreator"
