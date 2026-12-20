@@ -1,9 +1,9 @@
 cask "lightcreator" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.4.7"
-  sha256 arm:   "7083e0bb9bf5f6396c8569d42fb14872b76af2ed87247ba924d18b293b8e2411",
-         intel: "d4d3c5b23a43be8ed0ec8977609cf74afb580b325a2ce018b21a931586a0b826"
+  version "1.4.8"
+  sha256 arm:   "d332a52e441c562b43fd56e7c990d18a22038799a93f497816bd9020d68a9be6",
+         intel: "7d45f26be082df8b61b756b78cf6f235f108cdcadfb3a411f3a0544042ea7f26"
 
   url "https://github.com/michalsarna/LightCreator/releases/download/v#{version}/lightcreator-v#{version}-macos-#{arch}.dmg"
   name "LightCreator"
