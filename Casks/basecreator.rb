@@ -1,9 +1,9 @@
 cask "basecreator" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.9.9"
-  sha256 arm:   "0e6e8e11646341577ef31b4ccde3fcbd5d7f106c58d4768f91b9226a2757ca80",
-         intel: "fa9a19b6508ff419092c7826277722b283ca21b280c12f09cc36195ba8c259fe"
+  version "4.0.1"
+  sha256 arm:   "9120a4dd1c98fcc17ebd40fd0105071e5f00b0d6bc674acc26f9b9aba3a9634d",
+         intel: "40e928307b66a9d599f70b03e2e5fb8ce71d8e637277fcde5f9459c7d935740b"
 
   url "https://github.com/michalsarna/baseCreator/releases/download/v#{version}/basecreator-v#{version}-macos-#{arch}.dmg"
   name "BaseCreator"
