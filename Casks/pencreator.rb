@@ -1,9 +1,9 @@
 cask "pencreator" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.4.4"
-  sha256 arm:   "5d0468e6265df9ac6d3b343fab546fe07b08f3d2aac1deb859579b8377788adc",
-         intel: "3c4ec829cb2e25cce5c5eb9a6294f284a66b5330fdc082e5a104b47e45c48efa"
+  version "1.4.5"
+  sha256 arm:   "dc78b1d625d31088aed16e249eef289b70117ccb736c6597a4d3bb7c011d468f",
+         intel: "1a1c6b2377f194dd91d9ddf255013dba88bdc9279b7edd1dd91df83151e1d988"
 
   url "https://github.com/michalsarna/PenCreator/releases/download/v#{version}/pencreator-v#{version}-macos-#{arch}.dmg"
   name "PenCreator"
